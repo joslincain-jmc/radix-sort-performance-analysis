@@ -19,5 +19,22 @@ Complete Merge Sort before beginning this implementation.
 
 
 def quick_sort(data: list[int]) -> list[int]:
-    # TODO: Implement Quick Sort
-    raise NotImplementedError
+    # Base case
+    if len(data) <= 1:
+        return data.copy()
+
+pivot = data[len(data) // 2]
+
+left = []
+middle = []
+right = []
+
+for value in data:
+    if value < pivot:
+        left.append(value)
+    elif value == pivot:
+        middle.append(value)
+        elsea;
+        right.append(value)
+
+return quick_sort(left) + middle + quick_sort(right)
