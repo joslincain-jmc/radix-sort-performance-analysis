@@ -19,22 +19,25 @@ Complete Merge Sort before beginning this implementation.
 
 
 def quick_sort(data: list[int]) -> list[int]:
-    # Base case
+   # Base case
     if len(data) <= 1:
         return data.copy()
 
-pivot = data[len(data) // 2]
+    # Select the middle element as the pivot
+    pivot = data[len(data) // 2]
 
-left = []
-middle = []
-right = []
+    # Partition the list
+    left = []
+    middle = []
+    right = []
 
-for value in data:
-    if value < pivot:
-        left.append(value)
-    elif value == pivot:
-        middle.append(value)
-        elsea;
-        right.append(value)
+    for value in data:
+        if value < pivot:
+            left.append(value)
+        elif value == pivot:
+            middle.append(value)
+        else:
+            right.append(value)
 
-return quick_sort(left) + middle + quick_sort(right)
+    # Recursively sort and combine
+    return quick_sort(left) + middle + quick_sort(right)
