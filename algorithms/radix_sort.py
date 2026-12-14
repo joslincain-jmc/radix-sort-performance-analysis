@@ -54,5 +54,33 @@ def _counting_sort(data: list[int], exp: int, base: int) -> list[int]:
     return output
 
 def radix_sort(data: list[int], base: int = 10) -> list[int]:
-    # TODO: Implement LSD Radix Sort
-    raise NotImplementedError
+    """Sort nonnegative integers using LSD Radix Sort."""
+
+    # Validate the radix base
+    if not isinstance(base, int) or base < 2:
+        raise ValueError("Base must be an integer greater than or equal to 2.")
+
+    # Validate the input
+    for number in data:
+        if not isinstance(number, int) or number < 0:
+            raise ValueError("Input must contain nonnegative integers.")
+
+    # Create a copy to preserve the original input
+    result = data.copy()
+
+    # Handle empty lists
+    if not result:
+        return result
+
+    # Find the maximum value to determine the number of passes
+    max_value = max(result)
+
+    # Start with the least significant digit
+    exp = 1
+
+    # Process each digit from least to most significant
+    while max_value // exp > 0:
+        result = _counting_sort(result, exp, base)
+        exp *= base
+
+    return result
