@@ -28,6 +28,30 @@ OPTIONAL:
 Implement MSD Radix Sort if time permits.
 """
 
+def _counting_sort(data: list[int], exp: int, base: int) -> list[int]:
+    """Perform a stable Counting Sort on a specific digit."""
+
+    n = len(data)
+    output = [0] * n
+    count = [0] * base
+
+    # Count the frequency of each digit
+    for number in data:
+        digit = (number // exp) % base
+        count[digit] += 1
+
+    # Calculate cumulative counts
+    for i in range(1, base):
+        count[i] += count[i - 1]
+
+    # Build the output array in reverse order for stability
+    for i in range(n - 1, -1, -1):
+        number = data[i]
+        digit = (number // exp) % base
+        output[count[digit] - 1] = number
+        count[digit] -= 1
+
+    return output
 
 def radix_sort(data: list[int], base: int = 10) -> list[int]:
     # TODO: Implement LSD Radix Sort
