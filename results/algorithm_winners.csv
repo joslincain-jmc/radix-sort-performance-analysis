@@ -1,0 +1,13 @@
+Experiment,Condition,Winner,Runtime
+Scalability,1000,quick_sort,0.0012601400027051567
+Scalability,10000,radix_sort,0.014923619991168379
+Scalability,100000,radix_sort,0.23086418000748382
+Scalability,1000000,quick_sort,3.09861787998816
+Integer Range,99,quick_sort,0.024244499998167156
+Integer Range,9999,radix_sort,0.10104424001183361
+Integer Range,999999,quick_sort,0.1413912999909371
+Integer Range,999999999,radix_sort,0.24248120001284407
+Distribution,Duplicate-heavy,quick_sort,0.023063079989515244
+Distribution,Random,quick_sort,0.12012098000850528
+Distribution,Reverse-sorted,quick_sort,0.13491148001048714
+Distribution,Sorted,quick_sort,0.11241683998377994

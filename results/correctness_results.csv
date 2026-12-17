@@ -1,0 +1,131 @@
+Algorithm,Base,Test Case,Correct Output,Input Preserved,New List,Passed
+merge_sort,N/A,Empty,True,True,True,True
+merge_sort,N/A,Single element,True,True,True,True
+merge_sort,N/A,Random,True,True,True,True
+merge_sort,N/A,Sorted,True,True,True,True
+merge_sort,N/A,Reverse sorted,True,True,True,True
+merge_sort,N/A,Duplicates,True,True,True,True
+merge_sort,N/A,All identical,True,True,True,True
+merge_sort,N/A,Zeros,True,True,True,True
+merge_sort,N/A,All zeros,True,True,True,True
+merge_sort,N/A,Large integers,True,True,True,True
+quick_sort,N/A,Empty,True,True,True,True
+quick_sort,N/A,Single element,True,True,True,True
+quick_sort,N/A,Random,True,True,True,True
+quick_sort,N/A,Sorted,True,True,True,True
+quick_sort,N/A,Reverse sorted,True,True,True,True
+quick_sort,N/A,Duplicates,True,True,True,True
+quick_sort,N/A,All identical,True,True,True,True
+quick_sort,N/A,Zeros,True,True,True,True
+quick_sort,N/A,All zeros,True,True,True,True
+quick_sort,N/A,Large integers,True,True,True,True
+sorted,N/A,Empty,True,True,True,True
+sorted,N/A,Single element,True,True,True,True
+sorted,N/A,Random,True,True,True,True
+sorted,N/A,Sorted,True,True,True,True
+sorted,N/A,Reverse sorted,True,True,True,True
+sorted,N/A,Duplicates,True,True,True,True
+sorted,N/A,All identical,True,True,True,True
+sorted,N/A,Zeros,True,True,True,True
+sorted,N/A,All zeros,True,True,True,True
+sorted,N/A,Large integers,True,True,True,True
+radix_sort,2,Empty,True,True,True,True
+radix_sort,2,Single element,True,True,True,True
+radix_sort,2,Random,True,True,True,True
+radix_sort,2,Sorted,True,True,True,True
+radix_sort,2,Reverse sorted,True,True,True,True
+radix_sort,2,Duplicates,True,True,True,True
+radix_sort,2,All identical,True,True,True,True
+radix_sort,2,Zeros,True,True,True,True
+radix_sort,2,All zeros,True,True,True,True
+radix_sort,2,Large integers,True,True,True,True
+msd_radix_sort,2,Empty,True,True,True,True
+msd_radix_sort,2,Single element,True,True,True,True
+msd_radix_sort,2,Random,True,True,True,True
+msd_radix_sort,2,Sorted,True,True,True,True
+msd_radix_sort,2,Reverse sorted,True,True,True,True
+msd_radix_sort,2,Duplicates,True,True,True,True
+msd_radix_sort,2,All identical,True,True,True,True
+msd_radix_sort,2,Zeros,True,True,True,True
+msd_radix_sort,2,All zeros,True,True,True,True
+msd_radix_sort,2,Large integers,True,True,True,True
+radix_sort,10,Empty,True,True,True,True
+radix_sort,10,Single element,True,True,True,True
+radix_sort,10,Random,True,True,True,True
+radix_sort,10,Sorted,True,True,True,True
+radix_sort,10,Reverse sorted,True,True,True,True
+radix_sort,10,Duplicates,True,True,True,True
+radix_sort,10,All identical,True,True,True,True
+radix_sort,10,Zeros,True,True,True,True
+radix_sort,10,All zeros,True,True,True,True
+radix_sort,10,Large integers,True,True,True,True
+msd_radix_sort,10,Empty,True,True,True,True
+msd_radix_sort,10,Single element,True,True,True,True
+msd_radix_sort,10,Random,True,True,True,True
+msd_radix_sort,10,Sorted,True,True,True,True
+msd_radix_sort,10,Reverse sorted,True,True,True,True
+msd_radix_sort,10,Duplicates,True,True,True,True
+msd_radix_sort,10,All identical,True,True,True,True
+msd_radix_sort,10,Zeros,True,True,True,True
+msd_radix_sort,10,All zeros,True,True,True,True
+msd_radix_sort,10,Large integers,True,True,True,True
+radix_sort,16,Empty,True,True,True,True
+radix_sort,16,Single element,True,True,True,True
+radix_sort,16,Random,True,True,True,True
+radix_sort,16,Sorted,True,True,True,True
+radix_sort,16,Reverse sorted,True,True,True,True
+radix_sort,16,Duplicates,True,True,True,True
+radix_sort,16,All identical,True,True,True,True
+radix_sort,16,Zeros,True,True,True,True
+radix_sort,16,All zeros,True,True,True,True
+radix_sort,16,Large integers,True,True,True,True
+msd_radix_sort,16,Empty,True,True,True,True
+msd_radix_sort,16,Single element,True,True,True,True
+msd_radix_sort,16,Random,True,True,True,True
+msd_radix_sort,16,Sorted,True,True,True,True
+msd_radix_sort,16,Reverse sorted,True,True,True,True
+msd_radix_sort,16,Duplicates,True,True,True,True
+msd_radix_sort,16,All identical,True,True,True,True
+msd_radix_sort,16,Zeros,True,True,True,True
+msd_radix_sort,16,All zeros,True,True,True,True
+msd_radix_sort,16,Large integers,True,True,True,True
+radix_sort,256,Empty,True,True,True,True
+radix_sort,256,Single element,True,True,True,True
+radix_sort,256,Random,True,True,True,True
+radix_sort,256,Sorted,True,True,True,True
+radix_sort,256,Reverse sorted,True,True,True,True
+radix_sort,256,Duplicates,True,True,True,True
+radix_sort,256,All identical,True,True,True,True
+radix_sort,256,Zeros,True,True,True,True
+radix_sort,256,All zeros,True,True,True,True
+radix_sort,256,Large integers,True,True,True,True
+msd_radix_sort,256,Empty,True,True,True,True
+msd_radix_sort,256,Single element,True,True,True,True
+msd_radix_sort,256,Random,True,True,True,True
+msd_radix_sort,256,Sorted,True,True,True,True
+msd_radix_sort,256,Reverse sorted,True,True,True,True
+msd_radix_sort,256,Duplicates,True,True,True,True
+msd_radix_sort,256,All identical,True,True,True,True
+msd_radix_sort,256,Zeros,True,True,True,True
+msd_radix_sort,256,All zeros,True,True,True,True
+msd_radix_sort,256,Large integers,True,True,True,True
+radix_sort,1024,Empty,True,True,True,True
+radix_sort,1024,Single element,True,True,True,True
+radix_sort,1024,Random,True,True,True,True
+radix_sort,1024,Sorted,True,True,True,True
+radix_sort,1024,Reverse sorted,True,True,True,True
+radix_sort,1024,Duplicates,True,True,True,True
+radix_sort,1024,All identical,True,True,True,True
+radix_sort,1024,Zeros,True,True,True,True
+radix_sort,1024,All zeros,True,True,True,True
+radix_sort,1024,Large integers,True,True,True,True
+msd_radix_sort,1024,Empty,True,True,True,True
+msd_radix_sort,1024,Single element,True,True,True,True
+msd_radix_sort,1024,Random,True,True,True,True
+msd_radix_sort,1024,Sorted,True,True,True,True
+msd_radix_sort,1024,Reverse sorted,True,True,True,True
+msd_radix_sort,1024,Duplicates,True,True,True,True
+msd_radix_sort,1024,All identical,True,True,True,True
+msd_radix_sort,1024,Zeros,True,True,True,True
+msd_radix_sort,1024,All zeros,True,True,True,True
+msd_radix_sort,1024,Large integers,True,True,True,True

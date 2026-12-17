@@ -11,3 +11,5 @@ data/processed/*
 
 !data/raw/.gitkeep
 !data/processed/.gitkeep
+# Downloaded CAIDA datasets
+data/*.pfx2as.gz
